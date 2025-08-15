@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: antiquewhite;
+    /* height: 100vh; */
+}
+.nav{
+    display: flex;
+    background-color: white;
+    padding: 8px;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow:  0 2px 4px 0;
+}
+.nav-first{
+    margin-left: 25px;
+    width: 50%;
+}
+.nav-second{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    align-items: center;
+}
+.nav-logo{
+    border-radius: 360px;
+    padding: 1px;
+}
+.head{
+    text-align: center;
+    margin: 50px;
+}
+.body{
+    background-color: white;
+    padding-top: 10px;
+}
+.body-title{
+    margin: 0px 0px 10px 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.body-main{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+.post-card{
+    display: flex;
+    align-items: start;
+    background-color: antiquewhite;
+    margin: 10px;
+    border-radius: 5px;
+    padding:10px;
+}
+.empty-box{
+    width: 100px;
+    height: 70px;
+    background-color: black;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+ .image{
+    background-image: url("Desert.jpg");
+    color: white;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;;
+     /* background-color: red;  */
+} 
+
+.image p{
+    font-size: 20px;
+    padding: 10px;
+}
+.suscribe{
+    text-align: center;
+    background-color: white;
+    padding: 15px;
+}
+.suscribe p{
+    margin: 10px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+.newsletter{
+    display: flex;
+    background-color: antiquewhite;
+    width: 50%;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+    font-size: 20px;
+}
+.newsletter input{
+    padding: 8px;
+    background-color: antiquewhite;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    width: 100%;
+}
+.suscribe-but{
+    border-radius: 15px;
+    background-color: rgb(243, 164, 60);
+    border: none;
+    padding: 8px;
+}
+.suscribe-but:hover{
+    background-color: antiquewhite;
+}
+.social{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+}
+.social img{
+    background-color: brown;
+    height: 30px;
+    padding: 5px;
+    border-radius: 360px;
+}
